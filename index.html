@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>RoboAula Primària</title>
+<title>CodiAula Primària</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
 /* Layout: capçalera amb pestanyes; al generador, formulari a l'esquerra i dossier a la dreta (en columna al mòbil). */
@@ -272,7 +272,7 @@ body{margin:0}
       <div class="brand-mark" aria-hidden="true">
         <svg viewBox="12 4 196 192"><defs><clipPath id="cp2"><circle cx="110" cy="100" r="82"></circle></clipPath></defs><circle cx="110" cy="100" r="94" fill="#E9D5A6" stroke="#2A2018" stroke-width="6"></circle><g clip-path="url(#cp2)"><rect x="20" y="10" width="92" height="190" fill="#74B898"></rect><rect x="108" y="10" width="92" height="190" fill="#F4C5A0"></rect><rect x="106" y="10" width="8" height="190" fill="#E9D5A6" stroke="#2A2018" stroke-width="2"></rect></g><circle cx="110" cy="100" r="82" fill="none" stroke="#2A2018" stroke-width="3"></circle><path d="M40 66 H64" fill="none" stroke="#FFFDF5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".95"></path><path d="M162 68 L173 56 L184 68 Z" fill="none" stroke="#FFFDF5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".95"></path><path d="M150 150 H182" fill="none" stroke="#FFFDF5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".95"></path><g transform="translate(40 38) scale(1.4)"><line x1="50" y1="10" x2="50" y2="23" stroke="#2A2018" stroke-width="4" stroke-linecap="round"></line><circle cx="50" cy="8" r="6" fill="#F4B63A" stroke="#2A2018" stroke-width="3"></circle><rect x="6" y="42" width="9" height="20" rx="4" fill="#E58A42" stroke="#2A2018" stroke-width="3"></rect><rect x="85" y="42" width="9" height="20" rx="4" fill="#E58A42" stroke="#2A2018" stroke-width="3"></rect><rect x="14" y="22" width="72" height="58" rx="17" fill="#fff" stroke="#2A2018" stroke-width="4.5"></rect><rect x="24" y="32" width="52" height="38" rx="11" fill="#FFF0E0"></rect><circle cx="39" cy="49" r="5.5" fill="#E58A42"></circle><circle cx="61" cy="49" r="5.5" fill="#E58A42"></circle><path d="M40 59 Q50 67 60 59" fill="none" stroke="#2A2018" stroke-width="3.6" stroke-linecap="round"></path></g></svg>
       </div>
-      <div><h1>RoboAula Primària</h1><small>Activitats de robòtica per a mestres</small></div>
+      <div><h1>CodiAula Primària</h1><small>Robòtica i programació per a mestres</small></div>
     </div>
     <nav class="tabs" aria-label="Seccions">
       <button type="button" data-view="generador">Generador</button>
@@ -1888,7 +1888,7 @@ function buildPdf(a, ids) {
     doc.setPage(p);
     doc.setDrawColor(...acc); doc.setLineWidth(0.6); doc.line(PM, PH - 9.5, PW - PM, PH - 9.5);
     doc.setFont("helvetica", "normal"); doc.setFontSize(8); doc.setTextColor(110, 110, 110);
-    doc.text(doc.splitTextToSize(pdfSafe("RoboAula Primària · " + a.titol), 128)[0] || "", PM, PH - 5.5); doc.text("Pàgina " + p + " de " + n, PW - PM, PH - 5.5, { align: "right" });
+    doc.text(doc.splitTextToSize(pdfSafe("CodiAula Primària · " + a.titol), 128)[0] || "", PM, PH - 5.5); doc.text("Pàgina " + p + " de " + n, PW - PM, PH - 5.5, { align: "right" });
     {
       try {
         const dp = document.querySelector(".credit-logo"), cc = document.querySelector(".credit-cc img");
