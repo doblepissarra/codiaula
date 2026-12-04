@@ -400,11 +400,11 @@ body{margin:0}
 
 /* ---------- Dades ---------- */
 const CYCLES = [
-  { id: "inicial", label: "Inicial", sub: "1r i 2n · 6-8 anys" },
-  { id: "mitja", label: "Mitjà", sub: "3r i 4t · 8-10 anys" },
-  { id: "superior", label: "Superior", sub: "5è i 6è · 10-12 anys" }
+  { id: "inicial", label: "Primer cicle", sub: "1r i 2n · 6-8 anys" },
+  { id: "mitja", label: "Segon cicle", sub: "3r i 4t · 8-10 anys" },
+  { id: "superior", label: "Tercer cicle", sub: "5è i 6è · 10-12 anys" }
 ];
-const CYCLE_NAME = { inicial: "Cicle Inicial (1r i 2n)", mitja: "Cicle Mitjà (3r i 4t)", superior: "Cicle Superior (5è i 6è)" };
+const CYCLE_NAME = { inicial: "Primer cicle (1r i 2n)", mitja: "Segon cicle (3r i 4t)", superior: "Tercer cicle (5è i 6è)" };
 
 const AREAS = [
   { id: "mates", label: "Matemàtiques", scope: "numeració i càlcul, mesura, geometria i espai, estadística i probabilitat, resolució de problemes matemàtics" },
@@ -448,12 +448,12 @@ const ROBOTS = [
     acc: ["Xilòfon musical per a Dash", "Llançador de pilotes (Launcher)", "Accessori pinça/pala per empènyer objectes", "Disfressa de conill/orelles"],
     desc: "Robot carismàtic amb cap independent. Ideal per a projectes de mesura, coordenades polars, teatre de titelles i circuits interactius.",
     tip: "Aprofita el cap mòbil per fer que Dash «saludi», «negui» o «cerqui» elements girant el cap abans de desplaçar-se." },
-  { id: "edison", name: "Robot Edison (v2.0 / v3)", brand: "Meet Edison", cycles: ["inicial", "mitja", "superior"], app: "EdBlocks (Inicial), EdScratch (Mitjà), EdPy (Superior) i codis de barres",
+  { id: "edison", name: "Robot Edison (v2.0 / v3)", brand: "Meet Edison", cycles: ["inicial", "mitja", "superior"], app: "EdBlocks (primer cicle), EdScratch (segon cicle), EdPy (tercer cicle) i codis de barres",
     sensors: ["Sensor de línia inferior (infraroig)", "Sensors d'obstacles frontals per infrarojos", "Sensors de llum LDR duals", "Sensor de so (aplaudiments)", "Receptor i transmissor IR"],
     actuators: ["2 motors pas a pas amb tracció diferencial", "2 LEDs vermells frontals", "Brunzidor piezoelèctric (tons, bips i notes)"],
     acc: ["Peces LEGO i LEGO Technic (compatibles)", "Targetes i fulls de codis de barres impresos", "Retolador escolar adaptat al suport central", "Full de calibratge EdMat o pista de cinta aïllant negra", "Cable EdComm per a la transferència de programes"],
-    desc: "Robot robust i de baix cost, compatible amb peces LEGO. Permet una progressió: codis de barres en paper a Cicle Inicial, EdBlocks i EdScratch a Cicle Mitjà, Python (EdPy) a Cicle Superior.",
-    tip: "A Cicle Inicial, imprimeix les targetes de codis de barres: els infants posen el robot a sobre i premen el botó de lectura. A Mitjà i Superior, combina dos Edison i peces LEGO Technic." },
+    desc: "Robot robust i de baix cost, compatible amb peces LEGO. Permet una progressió: codis de barres en paper al primer cicle, EdBlocks i EdScratch al segon cicle, Python (EdPy) al tercer cicle.",
+    tip: "Al primer cicle, imprimeix les targetes de codis de barres: els infants posen el robot a sobre i premen el botó de lectura. Al segon i tercer cicle, combina dos Edison i peces LEGO Technic." },
   { id: "codey-rocky", name: "Codey Rocky", brand: "Makeblock", cycles: ["mitja", "superior"], app: "mBlock 5 (web, tauletes i PC)",
     sensors: ["Sensor de color i llum", "Seguidor de línies dual", "Giroscopi de 6 eixos", "Sensor de volum/so", "Sensor de llum ambiental", "Receptor i emissor d'infrarojos", "Potenciòmetre manual"],
     actuators: ["Matriu LED 16x8 (emocions, text, xifres)", "Altaveu de so i efectes", "Llums LED RGB", "Motors de tracció contínua"],
